@@ -1,5 +1,7 @@
 # Face-Recognition-Report
 
+## 成員:林宗翰11224118、羅聖幃11224123、錢俊宇11224127
+
 ## 使用 Google Colab 和機器學習實現人臉識別（scikit-learn ANN / MLP）
 
 參考文章：[使用 Google Colab 和機器學習實現人臉識別（Toolify）](https://www.toolify.ai/tw/ai-news-tw/%E4%BD%BF%E7%94%A8-google-colab-%E5%92%8C%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92%E5%AF%A6%E7%8F%BE%E4%BA%BA%E8%87%89%E8%AD%98%E5%88%A5-3430881)
